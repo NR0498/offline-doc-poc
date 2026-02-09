@@ -1,0 +1,7 @@
+[
+  {
+    "page": 1,
+    "chunk_id": 0,
+    "text": "Sample Selectable Text PDF This is a normal digital PDF. The text in this document is selectable, searchable, and can be extracted directly without using OCR. You should be able to select this text using your mouse and copy it. Use this PDF to test the FAST PATH (digital PDF extraction) in your document intelligence pipeline."
+  }
+]

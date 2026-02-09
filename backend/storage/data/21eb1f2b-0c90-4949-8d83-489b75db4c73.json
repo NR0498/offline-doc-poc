@@ -1,0 +1,27 @@
+[
+  {
+    "page": 1,
+    "chunk_id": 0,
+    "text": "Company Security Policy Overview This document describes the internal security policies of ACME Technologies. It is intended for employees and contractors who handle sensitive company data."
+  },
+  {
+    "page": 2,
+    "chunk_id": 0,
+    "text": "1. Data Classification ACME Technologies classifies data into three categories: Public, Internal, and Confidential. Confidential data includes customer personal information, financial records, and proprietary source code. Access to confidential data is restricted and monitored."
+  },
+  {
+    "page": 3,
+    "chunk_id": 0,
+    "text": "2. Access Control All employees must use multi-factor authentication when accessing internal systems. Access rights are granted based on the principle of least privilege. Employees must not share passwords or access credentials."
+  },
+  {
+    "page": 4,
+    "chunk_id": 0,
+    "text": "3. Incident Response In the event of a suspected security incident, employees must report the issue to the security team within 24 hours. The security team will investigate, contain the incident, and document findings in an incident report."
+  },
+  {
+    "page": 5,
+    "chunk_id": 0,
+    "text": "4. Compliance and Auditing ACME Technologies complies with ISO 27001 standards. Regular internal audits are conducted every six months to ensure compliance with security policies and regulatory requirements."
+  }
+]
